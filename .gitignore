@@ -1,4 +1,4 @@
-*.vcxproj.user
+﻿*.vcxproj.user
 *.sdf
 *.opensdf
 .vs
@@ -7,4 +7,4 @@ bin
 *.VC.opendb
 *.VC.db
 .idea
-cmake-build-*
+build/

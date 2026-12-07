@@ -44,6 +44,17 @@ set(ALL_FILES
 ################################################################################
 add_library(${PROJECT_NAME} SHARED ${ALL_FILES})
 
+################################################################################
+# DetourXS ships LDE64x64.lib and references it as "DetourXS/LDE64x64.lib",
+# so the src directory has to be on the linker search path.
+################################################################################
+if(MSVC)
+    target_link_options(${PROJECT_NAME} PRIVATE
+        "/LIBPATH:${CMAKE_CURRENT_SOURCE_DIR}/src"
+    )
+    target_compile_options(${PROJECT_NAME} PRIVATE /EHsc)
+endif()
+
 #use_props(${PROJECT_NAME} "${CMAKE_CONFIGURATION_TYPES}" "${DEFAULT_CXX_PROPS}")
 ################################################################################
 # Includes for CMake from *.props
