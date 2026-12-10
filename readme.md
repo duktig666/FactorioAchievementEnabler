@@ -17,8 +17,16 @@ generic ones when the exact set does not fully apply.
 
 ## Installation
 
-Grab the latest `version.dll` from [releases](/../../releases) and put it next to
-`factorio.exe` (`Factorio\bin\x64`).
+Grab the latest `version.dll`:
+
+- [Releases page](/../../releases) (preferred once an asset is attached), or
+- the prebuilt copy committed in this repo:
+  [`dist/version.dll`](dist/version.dll)
+  direct download:
+  `https://raw.githubusercontent.com/duktig666/FactorioAchievementEnabler/master/dist/version.dll`
+
+Put it next to `factorio.exe` (`Factorio\bin\x64`). The matching SHA256 is in
+[`dist/SHA256.txt`](dist/SHA256.txt).
 
 If you use Steam, add `cmd /c start "" %command%` as the launch options under the
 game properties.
